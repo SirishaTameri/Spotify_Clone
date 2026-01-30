@@ -1,0 +1,85 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.app__body {
+  display: flex;
+  flex: 1;
+}
+.sidebar {
+  width: 250px;
+  background-color: #1f1f1f;
+  color: white;
+  padding: 20px;
+}
+.sidebar__logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.sidebar__playlists ul {
+  list-style-type: none;
+  padding: 0;
+}
+.sidebar__playlists li {
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.header {
+  background-color: #1db954; 
+  color: white;
+  text-align: center;
+  padding: 10px 20px; 
+  font-size: 18px;
+  margin: 0;
+}
+.player {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.controls {
+  margin-top: 20px;
+}
+button {
+  background-color: #1db954;
+  border: none;
+  padding: 5px 5px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+.music-note {
+  margin-top: 20px;
+  color: white; 
+  font-size: 18px;
+}
+button:hover {
+  opacity: 0.8;
+}
+body {
+  background-image: url('./assets/background.jpg'); 
+  background-size: cover; 
+  background-position: center center;
+  background-attachment: fixed; 
+  height: 100vh;
+  margin: 0;
+}
+.App {
+  text-align: center;
+}
+footer {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background-color: #1f1f1f;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+footer p {
+  margin: 0;
+}
